@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kartoteka osób</string>
+    <string name="home_subtitle">Wybierz, co chcesz zrobić</string>
+    <plurals name="people_count">
+        <item quantity="one">Zapisana %d osoba</item>
+        <item quantity="few">Zapisane %d osoby</item>
+        <item quantity="many">Zapisanych %d osób</item>
+        <item quantity="other">Zapisanych %d osób</item>
+    </plurals>
+    <string name="action_add">Dodaj osobę</string>
+    <string name="action_list">Wyświetl listę danych</string>
+    <string name="action_delete">Usuń osobę</string>
+    <string name="tab_add">Dodaj</string>
+    <string name="tab_list">Lista</string>
+    <string name="tab_delete">Usuń</string>
+    <string name="title_list">Lista osób</string>
+    <string name="back">Wstecz</string>
+    <string name="first_name">Imię</string>
+    <string name="last_name">Nazwisko</string>
+    <string name="birth_date">Data urodzenia</string>
+    <string name="birth_date_hint">DD.MM.RRRR</string>
+    <string name="pick_date">Wybierz datę</string>
+    <string name="phone">Numer telefonu</string>
+    <string name="email">E-mail</string>
+    <string name="address">Adres</string>
+    <string name="save">Zapisz</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Anuluj</string>
+    <string name="delete">Usuń</string>
+    <string name="delete_person">Usuń: %1$s</string>
+    <string name="delete_question">Usunąć osobę?</string>
+    <string name="delete_message">Dane osoby %1$s zostaną trwale usunięte.</string>
+    <string name="empty_title">Lista jest pusta</string>
+    <string name="empty_message">Dodaj pierwszą osobę, aby zobaczyć ją tutaj.</string>
+    <string name="person_added">Dodano: %1$s</string>
+    <string name="person_deleted">Usunięto: %1$s</string>
+    <string name="person_duplicate">Ta osoba jest już na liście</string>
+    <string name="error_required">Pole jest wymagane</string>
+    <string name="error_too_long">Wpis jest za długi</string>
+    <string name="error_name">Użyj tylko liter, spacji, łącznika lub apostrofu</string>
+    <string name="error_date_format">Podaj istniejącą datę w formacie DD.MM.RRRR</string>
+    <string name="error_date_future">Data nie może być z przyszłości</string>
+    <string name="error_date_too_old">Podaj datę od 01.01.1900</string>
+    <string name="error_phone">Podaj od 9 do 15 cyfr, opcjonalnie z + na początku</string>
+    <string name="error_email">Podaj poprawny adres, np. jan@example.com</string>
+</resources>
